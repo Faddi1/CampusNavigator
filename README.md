@@ -90,7 +90,7 @@ The objective of CampusNavigator is to demonstrate how different data structures
 ## 👨‍💻 Developer
 
 **Fawad Khan**
-**Team**
+**Team : **
 **Abeeha Yahya,
 Muhammad Ibrahim,
 Simra Javed.**
