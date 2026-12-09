@@ -42,7 +42,7 @@ The project demonstrates the practical implementation of Data Structures and Alg
 ## 📸 Screenshots
 
 ### Main Menu
-![Main Menu](screenshots/main-menu.png)
+![Main Menu](screenshots/main.png)
 
 ### Map Management
 ![Map Management](screenshots/campus-map.png)
