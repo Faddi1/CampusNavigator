@@ -89,9 +89,13 @@ The objective of CampusNavigator is to demonstrate how different data structures
 
 ## 👨‍💻 Developer
 
-**Fawad**
+**Fawad Khan**
+**Team**
+Abeeha Yahya
+Muhammad Ibrahim
+Simra Javed
 
-BS Artificial Intelligence
+BS Artificial Intelligence 3rd Semester.
 
 GitHub: [Faddi1](https://github.com/Faddi1)
 
