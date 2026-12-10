@@ -1,51 +1,63 @@
-# CampusNavigator 🏫
+# 🏫 CampusNavigator
+### Campus Navigation & Event Management System
 
-### Campus Smart Navigation & Event Planner
+CampusNavigator is a C++ console-based application developed using Data Structures and Algorithms. It provides a system for managing campus locations, finding routes between buildings, organizing events, searching records, and maintaining navigation history.
 
-CampusNavigator is a C++ console-based application designed to manage campus locations, find routes between buildings, organize events, and maintain navigation history.
+The project demonstrates how different data structures and algorithms can be applied to solve real-world campus management and navigation problems.
 
-The project demonstrates the practical implementation of Data Structures and Algorithms to solve campus management and navigation problems.
+---
 
-## ✨ Features
+## ✨ Key Features
 
-- **Map Management:** Add and remove campus locations and roads.
-- **Road Management:** Add, remove, block, and reopen roads.
-- **Shortest Route:** Find the shortest route using Dijkstra's Algorithm.
-- **Fewest Stops:** Find a route with minimum stops using BFS.
-- **Event Management:** Add, delete, and view upcoming campus events.
-- **Fast Search:** Search locations and events using a Hash Table.
-- **Navigation History:** View recent routes and undo previous actions using Stack.
-- **File Management:** Save, load, and clear campus data.
-- **Speed Comparison:** Compare Hash Table vs Linear Search and BFS vs Dijkstra.
-- **Date and Time Management:** Set current date and time for event planning.
+- 🗺️ **Campus Map Management** – Add, remove, and manage campus locations and road connections.
+- 📍 **Shortest Path Navigation** – Find the shortest route between locations using Dijkstra's Algorithm.
+- 🚶 **Minimum Stops Navigation** – Find routes with fewer stops using Breadth-First Search (BFS).
+- 📅 **Event Management** – Add, remove, and manage campus events.
+- 🔍 **Fast Searching** – Search campus locations and events using Hash Tables.
+- 📚 **Navigation History** – Maintain navigation history and undo previous actions using Stack.
+- 💾 **File Management** – Save and load campus information.
+- ⚡ **Performance Benchmarking** – Compare searching and graph algorithms.
+
+---
 
 ## 🧠 Data Structures & Algorithms
 
-| Data Structure / Algorithm | Usage |
+| Data Structure | Application |
 |---|---|
-| Graph (Adjacency List) | Campus map and road connections |
-| Min-Heap | Route and event processing |
-| Dijkstra's Algorithm | Shortest distance route |
-| BFS | Fewest-stops route |
+| Graph | Campus map and connections |
+| Adjacency List | Graph representation |
+| Min Heap | Priority-based processing |
 | Hash Table | Fast searching |
 | Stack | Navigation history and undo |
-| File Handling | Saving and loading data |
+| File Handling | Data storage |
 
-## 🛠️ Technologies
+### Algorithms
+
+- **Dijkstra's Algorithm:** Finds the shortest distance between two locations.
+- **Breadth-First Search (BFS):** Finds routes with minimum stops.
+- **Hash Table Searching:** Provides efficient record searching.
+- **Benchmarking:** Measures and compares algorithm performance.
+
+---
+
+## 🛠️ Technologies Used
 
 - C++
-- Object-Oriented Programming
-- Data Structures and Algorithms
+- Object-Oriented Programming (OOP)
+- Data Structures and Algorithms (DSA)
 - Standard Template Library (STL)
 - File Handling
+- MinGW / G++ Compiler
 
-## 📸 Screenshots
+---
+
+## 📸 Project Screenshots
 
 ### Main Menu
-![Main Menu](screenshots/main.png)
+![Main Menu](screenshots/main-menu.png)
 
-### Map Management
-![Map Management](screenshots/campus-map.png)
+### Campus Map Management
+![Campus Map](screenshots/campus-map.png)
 
 ### Route Navigation
 ![Route Navigation](screenshots/route-navigation.png)
@@ -53,54 +65,89 @@ The project demonstrates the practical implementation of Data Structures and Alg
 ### Event Management
 ![Event Management](screenshots/events.png)
 
-### Speed Comparison
-![Speed Comparison](screenshots/benchmark.png)
+### Performance Benchmark
+![Benchmark](screenshots/benchmark.png)
 
-## ⚙️ How to Run
+---
+
+## ⚙️ Installation & Setup
 
 ### Requirements
-- C++ Compiler (G++)
-- C++17 support
 
-### Clone Repository
+- Windows 10/11
+- MinGW G++ Compiler
+- C++17 Support
+- Git
+
+### 1. Clone Repository
 
 ```bash
 git clone https://github.com/Faddi1/CampusNavigator.git
-cd CampusNavigator
 ```
 
-### Compile
+### 2. Open Project Directory
+
+```bash
+cd CampusNavigator/CampusNavigator
+```
+
+### 3. Compile Project
 
 ```bash
 g++ -std=c++17 *.cpp -o CampusNavigator.exe
 ```
 
-### Run
+### 4. Run Application
 
 ```bash
-CampusNavigator.exe
+.\CampusNavigator.exe
 ```
-
-Make sure all required `.cpp` and `.h` files are present before compiling.
-
-## 🎯 Project Objective
-
-The objective of CampusNavigator is to demonstrate how different data structures and algorithms can be used to manage campus maps, calculate routes, organize events, and handle data efficiently.
-
-## 👨‍💻 Developer
-
-**Fawad Khan**
-***Team :***
-**Abeeha Yahya,
-Muhammad Ibrahim,
-Simra Javed.**
-
-BS Artificial Intelligence, 3rd Semester.
-
-GitHub: [Faddi1](https://github.com/Faddi1)
 
 ---
 
-Developed as a university Data Structures and Algorithms project.
+## 📂 Project Structure
 
-⭐ If you like this project, consider giving it a star!
+```text
+CampusNavigator/
+│
+├── CampusNavigator/
+│   ├── main.cpp
+│   ├── Campus.cpp
+│   ├── Campus.h
+│   ├── Graph.cpp
+│   ├── Graph.h
+│   ├── HashTable.cpp
+│   ├── HashTable.h
+│   ├── MinHeap.cpp
+│   ├── EventManager.cpp
+│   ├── FileManager.cpp
+│   ├── Benchmark.cpp
+│   └── Other Source Files
+│
+├── screenshots/
+│
+└── README.md
+```
+
+---
+
+## 🎯 Project Objective
+
+The main objective of CampusNavigator is to apply Data Structures and Algorithms in a practical project. It combines graph-based navigation, searching, event management, file handling, and performance analysis in one application.
+
+---
+
+## 👨‍💻 Developer
+
+**Fawad** ***TEAM***  
+**Abeeha Yahya, Muhammad Ibrahim, Simra Javed**
+
+BS Artificial Intelligence
+
+GitHub: [@Faddi1](https://github.com/Faddi1)
+
+**Project:** CampusNavigator
+
+---
+
+⭐ If you find this project interesting, consider giving this repository a star!
