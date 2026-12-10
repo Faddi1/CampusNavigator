@@ -135,7 +135,7 @@ The main objective of CampusNavigator is to apply Data Structures and Algorithms
 ## 👨‍💻 Developer
 
 **Fawad** 
-***TEAM***  
+- ***TEAM***  
 **Abeeha Yahya, Muhammad Ibrahim, Simra Javed**
 
 BS Artificial Intelligence
