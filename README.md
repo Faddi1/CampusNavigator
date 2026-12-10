@@ -54,7 +54,7 @@ The project demonstrates how different data structures and algorithms can be app
 ## 📸 Project Screenshots
 
 ### Main Menu
-![Main Menu](screenshots/main-menu.png)
+![Main Menu](screenshots/main.png)
 
 ### Campus Map Management
 ![Campus Map](screenshots/campus-map.png)
