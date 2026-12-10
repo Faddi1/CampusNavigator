@@ -45,7 +45,6 @@ The project demonstrates how different data structures and algorithms can be app
 - C++
 - Object-Oriented Programming (OOP)
 - Data Structures and Algorithms (DSA)
-- Standard Template Library (STL)
 - File Handling
 - MinGW / G++ Compiler
 
@@ -123,10 +122,6 @@ CampusNavigator/
 │   ├── FileManager.cpp
 │   ├── Benchmark.cpp
 │   └── Other Source Files
-│
-├── screenshots/
-│
-└── README.md
 ```
 
 ---
@@ -139,7 +134,8 @@ The main objective of CampusNavigator is to apply Data Structures and Algorithms
 
 ## 👨‍💻 Developer
 
-**Fawad** ***TEAM***  
+**Fawad** 
+***TEAM***  
 **Abeeha Yahya, Muhammad Ibrahim, Simra Javed**
 
 BS Artificial Intelligence
