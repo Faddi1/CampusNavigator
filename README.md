@@ -64,9 +64,6 @@ The project demonstrates how different data structures and algorithms can be app
 ### Event Management
 ![Event Management](Screenshots/events.png)
 
-### Performance Benchmark
-![Benchmark](Screenshots/benchmark.png)
-
 ---
 
 ## ⚙️ Installation & Setup
