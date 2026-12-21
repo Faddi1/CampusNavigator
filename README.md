@@ -53,19 +53,19 @@ The project demonstrates how different data structures and algorithms can be app
 ## 📸 Project Screenshots
 
 ### Main Menu
-![Main Menu](screenshots/main.png)
+![Main Menu](Screenshots/main.png)
 
 ### Campus Map Management
-![Campus Map](screenshots/campus-map.png)
+![Campus Map](Screenshots/campus-map.png)
 
 ### Route Navigation
-![Route Navigation](screenshots/route-navigation.png)
+![Route Navigation](Screenshots/route-navigation.png)
 
 ### Event Management
-![Event Management](screenshots/events.png)
+![Event Management](Screenshots/events.png)
 
 ### Performance Benchmark
-![Benchmark](screenshots/benchmark.png)
+![Benchmark](Screenshots/benchmark.png)
 
 ---
 
